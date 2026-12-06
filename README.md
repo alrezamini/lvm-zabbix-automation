@@ -53,7 +53,7 @@ The LVM script presents a menu for setting up storage, installing LVM tools, lis
 
 During LVM setup, the script lists available block devices and allows the user to select a device to initialize as a Physical Volume.
 
-![Disk and partition selection](images/lvm-disk-selection.png)
+<img width="747" height="558" alt="image" src="https://github.com/user-attachments/assets/744762dc-70e1-487e-9fdb-f4b0296cfb04" />
 
 ### Creating LVM storage
 
