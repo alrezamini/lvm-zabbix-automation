@@ -48,18 +48,11 @@ The LVM script presents a menu for setting up storage, installing LVM tools, lis
 
 <img width="759" height="444" alt="image" src="https://github.com/user-attachments/assets/34e4c658-d70b-453b-9769-bd6ef81302ed" />
 
-
 ### Disk and partition selection
 
 During LVM setup, the script lists available block devices and allows the user to select a device to initialize as a Physical Volume.
 
 <img width="747" height="558" alt="image" src="https://github.com/user-attachments/assets/744762dc-70e1-487e-9fdb-f4b0296cfb04" />
-
-### Creating LVM storage
-
-This terminal output shows the selected device being initialized and the PV, VG, and LV creation workflow, followed by formatting the logical volume with `ext4`.
-
-![LVM creation output](images/lvm-pv-created.png)
 
 ### Zabbix setup menu
 
@@ -67,24 +60,11 @@ The Zabbix script provides menu options for the full installation workflow, serv
 
 <img width="726" height="228" alt="image" src="https://github.com/user-attachments/assets/5358836b-0c13-45f0-8dbd-ab9c217a09f0" />
 
-
 ### Service management
 
 The service-management menu allows an individual service or all listed services to be restarted and enabled. The example shows PostgreSQL being managed through the script.
 
-![Zabbix service management](images/zabbix-service-management.png)
-
-### Mounting PostgreSQL data on LVM
-
-The script accepts the Volume Group and Logical Volume names, mounts the selected logical volume at `/var/lib/postgresql`, and reports the result.
-
-![PostgreSQL logical volume mount](images/postgresql-lvm-mount.png)
-
-### Persistent mount configuration
-
-The final example shows the filesystem entry added to `/etc/fstab` using the logical volume's UUID so it can be mounted automatically during system startup.
-
-![Persistent PostgreSQL mount in fstab](images/fstab-persistent-mount.png)
+<img width="804" height="270" alt="image" src="https://github.com/user-attachments/assets/04e8d358-2008-4ca0-b94a-e89ac95c3f1b" />
 
 ## Project structure
 
