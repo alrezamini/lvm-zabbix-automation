@@ -45,6 +45,7 @@ The following screenshots are taken from the project demonstration and show the 
 ### LVM menu
 
 The LVM script presents a menu for setting up storage, installing LVM tools, listing disks, viewing PV/VG/LV information, and extending a logical volume.
+
 <img width="759" height="444" alt="image" src="https://github.com/user-attachments/assets/34e4c658-d70b-453b-9769-bd6ef81302ed" />
 
 
