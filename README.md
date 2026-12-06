@@ -65,7 +65,8 @@ This terminal output shows the selected device being initialized and the PV, VG,
 
 The Zabbix script provides menu options for the full installation workflow, service management, service status checks, and persistent mounting of PostgreSQL storage.
 
-![Zabbix setup menu](images/zabbix-menu.png)
+<img width="726" height="228" alt="image" src="https://github.com/user-attachments/assets/5358836b-0c13-45f0-8dbd-ab9c217a09f0" />
+
 
 ### Service management
 
